@@ -1,50 +1,82 @@
-# Welcome to your Expo app 👋
+# 🚌 SmartCommute — AI-Powered Bus Tracking & Prediction System
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+SmartCommute is an **AI-driven, privacy-first, and performance-optimized bus tracking platform** designed primarily for students and daily commuters.  
+It goes **beyond traditional tools like Google Maps** by integrating **real-time bus telemetry, historical travel patterns, and smart segment-based tracking** to deliver **precise, wait-free commuting**.
 
-## Get started
+---
 
-1. Install dependencies
+## 🚀 Features
 
-   ```bash
-   npm install
-   ```
+### 🎯 **Precision Arrival Predictions**
+- Alerts students **the moment the bus starts its journey**.
+- AI calculates **exact leave-home time** so you arrive **just as your bus does** — zero wait time.
 
-2. Start the app
+### 🗺 **Dynamic Bus Tracking**
+- Select **only the bus IDs you want to track** on the live map.
+- **Flicker-free, smooth updates** even when tracking multiple buses simultaneously.
 
-   ```bash
-   npx expo start
-   ```
+### 🔒 **Driver Privacy First**
+- Personal GPS coordinates are **never stored or transmitted**.
+- Location updates are published **only under bus IDs**, ensuring driver anonymity.
 
-In the output, you'll find options to open the app in a
+### ⚡ **Optimized Segment-Based Tracking**
+- Routes divided into **intelligent segments between stops**.
+- Reduces unnecessary GPS pings → **lower network load** and **faster system performance**.
+- Still provides **accurate, stop-by-stop** tracking.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🆚 Why SmartCommute > Google Maps
+Unlike Google Maps, which relies on **static schedules** and **road traffic estimates**, SmartCommute:
+- Integrates **live bus telemetry** + **historical movement patterns**.
+- Predicts **exact boarding times** for each passenger.
+- Eliminates guesswork and **completely removes unnecessary waiting**.
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 🛠 Tech Stack
+
+**Frontend**  
+- React.js / Angular  
+- Map Integration: Google Maps API  
+
+**Backend**  
+- Node.js (Express) / Python (Django)  
+- AI Prediction Layer (Python ML Models)  
+
+**Database**  
+- PostgreSQL / MongoDB  
+
+**Other Integrations**  
+- **GPS APIs** for real-time tracking  
+- **Razorpay/Stripe** for payment handling  
+- **Twilio/SMS Gateway** for instant alerts  
+
+**Deployment**  
+- AWS / Azure Cloud  
+- Docker & Kubernetes for containerized deployment  
+
+---
+
+## 📦 Installation & Setup
 
 ```bash
-npm run reset-project
-```
+# Clone the repository
+git clone https://github.com/your-username/smartcommute.git
+cd smartcommute
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+# Install backend dependencies
+cd backend
+npm install
 
-## Learn more
+# Install frontend dependencies
+cd ../frontend
+npm install
 
-To learn more about developing your project with Expo, look at the following resources:
+# Start backend server
+cd ../backend
+npm start
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+# Start frontend
+cd ../frontend
+npm start
